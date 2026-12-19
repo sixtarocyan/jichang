@@ -17,7 +17,7 @@
 
 下面是我自己用过的一些机场和个人评价，（完全主观），持续寻找好用的工具，不定期汇总更新：
 
-### 7. [极速 Cloud](https://191.101.132.80/#/register?code=Cpu3VHFm) <- 点击可跳转官网
+### 7. [极速 Cloud](https://8.218.129.235:44301/#/register?code=Cpu3VHFm) <- 点击可跳转官网 
 <img width="1277" height="678" alt="image" src="https://github.com/user-attachments/assets/2e8088cb-adf2-4253-bda8-f398576575d4" />
 
 官网平平无奇，套餐主要包括：
